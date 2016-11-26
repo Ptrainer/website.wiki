@@ -17,5 +17,5 @@ bundle update
 rake db:migrate
 rails s
 ```
-##Issues
+##Problèmes
 - Possibilité d'avoir du mal a installer la gem nokogiri (http://stackoverflow.com/questions/40038953/installing-nokogiri-on-mac-os-sierra-10-12)
