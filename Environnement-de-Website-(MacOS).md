@@ -11,6 +11,7 @@ gem install rails -v 5.0.0
 ```
 ## Lancer le serveur
 ```
+rvm use 2.3.0@rails5.0
 bundle install #la première fois
 rake db:create #la première fois
 bundle update
