@@ -8,6 +8,7 @@ rvm install 2.3.0
 rvm use 2.3.0@rails5.0 --create
 rvm use 2.3.0@rails5.0 --default
 gem install rails -v 5.0.0
+gem install bundler
 ```
 ## Lancer le serveur
 ```
