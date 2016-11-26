@@ -1,0 +1,21 @@
+## Environnement
+```bash
+\curl -sSL https://get.rvm.io | bash -s stable
+brew install postgres95
+rvm get head
+rvm reload
+rvm install 2.3.0
+rvm use 2.3.0@rails5.0 --create
+rvm use 2.3.0@rails5.0 --default
+gem install rails -v 5.0.0
+```
+## Lancer le serveur
+```
+bundle install #la première fois
+rake db:create #la première fois
+bundle update
+rake db:migrate
+rails s
+```
+##Issues
+- Possibilité d'avoir du mal a installer la gem nokogiri (http://stackoverflow.com/questions/40038953/installing-nokogiri-on-mac-os-sierra-10-12)
