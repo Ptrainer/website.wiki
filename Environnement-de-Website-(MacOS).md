@@ -14,8 +14,8 @@ gem install rails -v 5.0.0
 rvm use 2.3.0@rails5.0
 bundle install #la première fois
 rake db:create #la première fois
-bundle update
-rake db:migrate
+bundle update #si mise à jour nécéssaire
+rake db:migrate #si mise à jour nécéssaire
 rails s
 ```
 ##Problèmes
