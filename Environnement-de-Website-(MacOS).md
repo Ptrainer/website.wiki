@@ -21,3 +21,6 @@ rails s
 ```
 ##Problèmes
 - Possibilité d'avoir du mal a installer la gem nokogiri (http://stackoverflow.com/questions/40038953/installing-nokogiri-on-mac-os-sierra-10-12)
+
+##Ajouts
+- Pour faire fonctionner la génération de l'erd `brew install graphviz`
